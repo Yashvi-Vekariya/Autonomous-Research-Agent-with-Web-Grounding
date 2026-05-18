@@ -119,6 +119,12 @@ pip install -r requirements.txt
 copy .env.example .env
 ```
 
+
+https://omni-mind-weave-96.lovable.app/
+
+https://autonomous-research-agen-wwfzafl.gamma.site/
+
+
 Add your keys to `.env`:
 
 ```bash
